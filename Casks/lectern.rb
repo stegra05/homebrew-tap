@@ -33,9 +33,5 @@ cask "lectern" do
     damaged, clear the quarantine flag:
 
       xattr -cr "#{appdir}/Lectern.app"
-
-    or reinstall with:
-
-      brew reinstall --cask --no-quarantine lectern
   EOS
 end
