@@ -1,9 +1,9 @@
 cask "lectern" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.2.0"
-  sha256 arm:   "5d683d5f7db55d907d3d39bc54ca272cd5c720cee49bf5ee044819c0364da493",
-         intel: "a9c2aed42f3c8d752e93ca798068699023b2f43800fb8967c07c4b907c4e0d90"
+  version "2.3.0"
+  sha256 arm:   "db54e2182125d8259646b86de32d109e0d0bdf61247b3329a12c62b7562b5213",
+         intel: "43423ddcfc1d14dc916483d88b3955caffb5a86002954193b55dd8be051553c7"
 
   url "https://github.com/stegra05/Lectern/releases/download/v#{version}/Lectern_#{version}_#{arch}.dmg",
       verified: "github.com/stegra05/Lectern/"
