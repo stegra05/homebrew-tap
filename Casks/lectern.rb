@@ -1,11 +1,8 @@
 cask "lectern" do
-  arch arm: "aarch64", intel: "x64"
+  version "2.17.0"
+  sha256 "2e6e4cc9eb57322dbd1634c6da7fb5bb4f0e9ff44bc159d7a435db65084befb0"
 
-  version "2.16.0"
-  sha256 arm:   "6c389e8a93d1e386ced9f11a2c12deaa680de7f839b60990741db804d5cfcf13",
-         intel: "b12232dcaa6b0f0e01e60150cad6a1353df42fa8a14e0c0a2e0740d5d2843f2b"
-
-  url "https://github.com/stegra05/Lectern/releases/download/v#{version}/Lectern_#{version}_#{arch}.dmg",
+  url "https://github.com/stegra05/Lectern/releases/download/v#{version}/Lectern-macOS.dmg",
       verified: "github.com/stegra05/Lectern/"
   name "Lectern"
   desc "Turn lecture PDFs into Anki flashcards you can trust"
