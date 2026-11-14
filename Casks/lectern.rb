@@ -1,6 +1,6 @@
 cask "lectern" do
-  version "2.17.0"
-  sha256 "2e6e4cc9eb57322dbd1634c6da7fb5bb4f0e9ff44bc159d7a435db65084befb0"
+  version "2.18.0"
+  sha256 "ab545c4955d42863898cb396609e79f76374ac65238a0c2a0429f7371343b4d3"
 
   url "https://github.com/stegra05/Lectern/releases/download/v#{version}/Lectern-macOS.dmg",
       verified: "github.com/stegra05/Lectern/"
